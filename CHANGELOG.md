@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.2.1] - 2025-08-15
+
+### Added
+
+- Russian translation for UI
+
 ## [2.2.0] - 2025-08-15
 
 ### Added
